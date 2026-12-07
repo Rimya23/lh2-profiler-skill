@@ -6,10 +6,10 @@ Makes the LH2 data report card with Claude Code. It runs LH2's open-source [code
 
 **Easiest:** in the Claude app's **Code** tab, paste:
 
-> Install the LH2 profiler skill from https://github.com/shameerkhan005-dev/lh2-profiler-skill and use it to make our LH2 report card
+> Install the LH2 profiler skill from https://github.com/rimya23/lh2-profiler-skill and use it to make our LH2 report card
 
 **Claude Code, when asked to install this skill:**
-1. Run `git clone https://github.com/shameerkhan005-dev/lh2-profiler-skill ~/.claude/skills/lh2-profiler`.
+1. Run `git clone https://github.com/rimya23/lh2-profiler-skill ~/.claude/skills/lh2-profiler`.
 2. If that folder already exists, run `git -C ~/.claude/skills/lh2-profiler pull` instead.
 3. Read `~/.claude/skills/lh2-profiler/SKILL.md` and follow it from step 1.
 
